@@ -1,0 +1,46 @@
+{
+  "cli_version": "0.6.3",
+  "checkpoint_id": "35b7790ea36b",
+  "session_id": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+  "strategy": "manual-commit",
+  "created_at": "2026-05-28T07:03:47.632850367Z",
+  "branch": "main",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "README.md"
+  ],
+  "agent": "OpenCode",
+  "model": "gpt-5-mini",
+  "turn_id": "5351f577b82a",
+  "token_usage": {
+    "input_tokens": 8092,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 40192,
+    "output_tokens": 1845,
+    "api_call_count": 6
+  },
+  "session_metrics": {
+    "turn_count": 1
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-05-28T07:03:47.630983112Z",
+    "agent_lines": 2,
+    "agent_removed": 0,
+    "human_added": 216,
+    "human_modified": 0,
+    "human_removed": 0,
+    "total_committed": 218,
+    "total_lines_changed": 220,
+    "agent_percentage": 0.9090909090909091,
+    "metric_version": 2
+  },
+  "prompt_attributions": [
+    {
+      "checkpoint_number": 1,
+      "user_lines_added": 0,
+      "user_lines_removed": 0,
+      "agent_lines_added": 0,
+      "agent_lines_removed": 0
+    }
+  ]
+}

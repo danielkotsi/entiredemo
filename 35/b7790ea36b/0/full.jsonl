@@ -1,0 +1,632 @@
+{
+  "info": {
+    "id": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+    "slug": "nimble-comet",
+    "projectID": "d8bbc7d6fca917338a68227f70f9a474a6735902",
+    "directory": "/root/Panathenaia/entiredemo",
+    "path": "",
+    "title": "Enable tracking changes in @README.md",
+    "agent": "build",
+    "model": {
+      "id": "gpt-5-mini",
+      "providerID": "github-copilot"
+    },
+    "version": "1.15.11",
+    "summary": {
+      "additions": 2,
+      "deletions": 0,
+      "files": 1
+    },
+    "cost": 0,
+    "tokens": {
+      "input": 8092,
+      "output": 1845,
+      "reasoning": 0,
+      "cache": {
+        "read": 40192,
+        "write": 0
+      }
+    },
+    "time": {
+      "created": 1779951658246,
+      "updated": 1779951690936
+    }
+  },
+  "messages": [
+    {
+      "info": {
+        "role": "user",
+        "time": {
+          "created": 1779951658292
+        },
+        "agent": "build",
+        "model": {
+          "providerID": "github-copilot",
+          "modelID": "gpt-5-mini"
+        },
+        "summary": {
+          "diffs": [
+            {
+              "file": "README.md",
+              "patch": "Index: README.md\n===================================================================\n--- README.md\t\n+++ README.md\t\n@@ -1,9 +1,11 @@\n Project Demo Verification\n =========================\n \n This repository contains an entire demo used for verification.\n \n Random Note: The quick brown fox jumped over 13 lazy dogs — this README was\n created to confirm the workspace and file creation flow.\n \n If you can see this file, the demo workspace is being used correctly.\n+\n+Tracked with entire.\n",
+              "additions": 2,
+              "deletions": 0,
+              "status": "modified"
+            }
+          ]
+        },
+        "id": "msg_e6d62e517001dO2W0rk5jpre8j",
+        "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u"
+      },
+      "parts": [
+        {
+          "type": "text",
+          "text": "so make a change to the @README.md so that i can track the change with entire",
+          "id": "prt_e6d62e517002HiPA3RrnyqXJZb",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d62e517001dO2W0rk5jpre8j"
+        },
+        {
+          "type": "file",
+          "mime": "text/plain",
+          "filename": "README.md",
+          "url": "file:///root/Panathenaia/entiredemo/README.md",
+          "source": {
+            "text": {
+              "value": "@README.md",
+              "start": 24,
+              "end": 34
+            },
+            "type": "file",
+            "path": "README.md"
+          },
+          "id": "prt_e6d62e517003fcM9vEtjdSBrj6",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d62e517001dO2W0rk5jpre8j"
+        },
+        {
+          "type": "text",
+          "synthetic": true,
+          "text": "Called the Read tool with the following input: {\"filePath\":\"/root/Panathenaia/entiredemo/README.md\"}",
+          "id": "prt_e6d62e571001v4nPiXiMRWkljx",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d62e517001dO2W0rk5jpre8j"
+        },
+        {
+          "type": "text",
+          "synthetic": true,
+          "text": "<path>/root/Panathenaia/entiredemo/README.md</path>\n<type>file</type>\n<content>\n1: Project Demo Verification\n2: =========================\n3: \n4: This repository contains an entire demo used for verification.\n5: \n6: Random Note: The quick brown fox jumped over 13 lazy dogs — this README was\n7: created to confirm the workspace and file creation flow.\n8: \n9: If you can see this file, the demo workspace is being used correctly.\n\n(End of file - total 9 lines)\n</content>",
+          "id": "prt_e6d62e571002tIB3ExR9PoPAka",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d62e517001dO2W0rk5jpre8j"
+        }
+      ]
+    },
+    {
+      "info": {
+        "parentID": "msg_e6d62e517001dO2W0rk5jpre8j",
+        "role": "assistant",
+        "mode": "build",
+        "agent": "build",
+        "path": {
+          "cwd": "/root/Panathenaia/entiredemo",
+          "root": "/root/Panathenaia/entiredemo"
+        },
+        "cost": 0,
+        "tokens": {
+          "total": 8130,
+          "input": 5798,
+          "output": 668,
+          "reasoning": 0,
+          "cache": {
+            "write": 0,
+            "read": 1664
+          }
+        },
+        "modelID": "gpt-5-mini",
+        "providerID": "github-copilot",
+        "time": {
+          "created": 1779951658485,
+          "completed": 1779951667428
+        },
+        "finish": "tool-calls",
+        "id": "msg_e6d62e5f5001yxCVxt7TuA941T",
+        "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u"
+      },
+      "parts": [
+        {
+          "snapshot": "f7432e0f3e74269fba27c44c511d769be0b54ef0",
+          "type": "step-start",
+          "id": "prt_e6d630165001B7Ptblo8tNTRZI",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d62e5f5001yxCVxt7TuA941T"
+        },
+        {
+          "type": "text",
+          "text": "I'll add a single ASCII line to the README.md: \"Tracked with entire.\" I'll apply the minimal edit and then show the updated file so you can track it with your tool.",
+          "time": {
+            "start": 1779951665517,
+            "end": 1779951667336
+          },
+          "id": "prt_e6d63016d001012ROWRSAdqG0j",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d62e5f5001yxCVxt7TuA941T"
+        },
+        {
+          "type": "tool",
+          "tool": "apply_patch",
+          "callID": "call_yzMYfKZNyHKUfP55RctuX5ED",
+          "state": {
+            "status": "error",
+            "input": {
+              "patchText": "*** Begin Patch\n*** Update File: README.md\n@@\n 6: Random Note: The quick brown fox jumped over 13 lazy dogs — this README was\n 7: created to confirm the workspace and file creation flow.\n 8: \n 9: If you can see this file, the demo workspace is being used correctly.\n+10: \n+11: Tracked with entire.\n*** End Patch"
+            },
+            "error": "apply_patch verification failed: Error: Failed to find expected lines in /root/Panathenaia/entiredemo/README.md:\n6: Random Note: The quick brown fox jumped over 13 lazy dogs — this README was\n7: created to confirm the workspace and file creation flow.\n8: \n9: If you can see this file, the demo workspace is being used correctly.",
+            "time": {
+              "start": 1779951667327,
+              "end": 1779951667348
+            }
+          },
+          "id": "prt_e6d6303ff001haZdgadhWcVsTV",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d62e5f5001yxCVxt7TuA941T"
+        },
+        {
+          "reason": "tool-calls",
+          "snapshot": "f7432e0f3e74269fba27c44c511d769be0b54ef0",
+          "type": "step-finish",
+          "tokens": {
+            "total": 8130,
+            "input": 5798,
+            "output": 668,
+            "reasoning": 0,
+            "cache": {
+              "write": 0,
+              "read": 1664
+            }
+          },
+          "cost": 0,
+          "id": "prt_e6d6308be001GGlrsYJ7vLpiZm",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d62e5f5001yxCVxt7TuA941T"
+        }
+      ]
+    },
+    {
+      "info": {
+        "parentID": "msg_e6d62e517001dO2W0rk5jpre8j",
+        "role": "assistant",
+        "mode": "build",
+        "agent": "build",
+        "path": {
+          "cwd": "/root/Panathenaia/entiredemo",
+          "root": "/root/Panathenaia/entiredemo"
+        },
+        "cost": 0,
+        "tokens": {
+          "total": 7739,
+          "input": 919,
+          "output": 36,
+          "reasoning": 0,
+          "cache": {
+            "write": 0,
+            "read": 6784
+          }
+        },
+        "modelID": "gpt-5-mini",
+        "providerID": "github-copilot",
+        "time": {
+          "created": 1779951667435,
+          "completed": 1779951670137
+        },
+        "finish": "tool-calls",
+        "id": "msg_e6d6308eb0013PV2NN82QOwWjZ",
+        "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u"
+      },
+      "parts": [
+        {
+          "snapshot": "f7432e0f3e74269fba27c44c511d769be0b54ef0",
+          "type": "step-start",
+          "id": "prt_e6d63116a001i6JugcUewsz2AE",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d6308eb0013PV2NN82QOwWjZ"
+        },
+        {
+          "type": "tool",
+          "tool": "read",
+          "callID": "call_p22xWmMwWDYFoNz8fNA34Hl7",
+          "state": {
+            "status": "completed",
+            "input": {
+              "filePath": "/root/Panathenaia/entiredemo/README.md"
+            },
+            "output": "<path>/root/Panathenaia/entiredemo/README.md</path>\n<type>file</type>\n<content>\n1: Project Demo Verification\n2: =========================\n3: \n4: This repository contains an entire demo used for verification.\n5: \n6: Random Note: The quick brown fox jumped over 13 lazy dogs — this README was\n7: created to confirm the workspace and file creation flow.\n8: \n9: If you can see this file, the demo workspace is being used correctly.\n\n(End of file - total 9 lines)\n</content>",
+            "metadata": {
+              "preview": "Project Demo Verification\n=========================\n\nThis repository contains an entire demo used for verification.\n\nRandom Note: The quick brown fox jumped over 13 lazy dogs — this README was\ncreated to confirm the workspace and file creation flow.\n\nIf you can see this file, the demo workspace is being used correctly.",
+              "truncated": false,
+              "loaded": []
+            },
+            "title": "README.md",
+            "time": {
+              "start": 1779951670026,
+              "end": 1779951670043
+            }
+          },
+          "id": "prt_e6d63116d001Tun07xk2V16Ey3",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d6308eb0013PV2NN82QOwWjZ"
+        },
+        {
+          "reason": "tool-calls",
+          "snapshot": "f7432e0f3e74269fba27c44c511d769be0b54ef0",
+          "type": "step-finish",
+          "tokens": {
+            "total": 7739,
+            "input": 919,
+            "output": 36,
+            "reasoning": 0,
+            "cache": {
+              "write": 0,
+              "read": 6784
+            }
+          },
+          "cost": 0,
+          "id": "prt_e6d63133e001hlI4mcjPsqCvZs",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d6308eb0013PV2NN82QOwWjZ"
+        }
+      ]
+    },
+    {
+      "info": {
+        "parentID": "msg_e6d62e517001dO2W0rk5jpre8j",
+        "role": "assistant",
+        "mode": "build",
+        "agent": "build",
+        "path": {
+          "cwd": "/root/Panathenaia/entiredemo",
+          "root": "/root/Panathenaia/entiredemo"
+        },
+        "cost": 0,
+        "tokens": {
+          "total": 8433,
+          "input": 186,
+          "output": 567,
+          "reasoning": 0,
+          "cache": {
+            "write": 0,
+            "read": 7680
+          }
+        },
+        "modelID": "gpt-5-mini",
+        "providerID": "github-copilot",
+        "time": {
+          "created": 1779951670143,
+          "completed": 1779951677316
+        },
+        "finish": "tool-calls",
+        "id": "msg_e6d63137f001W8Ze35mgoPDGmG",
+        "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u"
+      },
+      "parts": [
+        {
+          "snapshot": "f7432e0f3e74269fba27c44c511d769be0b54ef0",
+          "type": "step-start",
+          "id": "prt_e6d6325ca001lzGsCEU5aQquk3",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d63137f001W8Ze35mgoPDGmG"
+        },
+        {
+          "type": "text",
+          "text": "I'll replace the README.md content with the same text plus the new tracking line. Replacing the whole file avoids matching issues with special characters.",
+          "time": {
+            "start": 1779951674830,
+            "end": 1779951677265
+          },
+          "id": "prt_e6d6325ce001lCW51wWcZ2hLnl",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d63137f001W8Ze35mgoPDGmG"
+        },
+        {
+          "type": "tool",
+          "tool": "apply_patch",
+          "callID": "call_ptkX3P3ItYKAhRxgwkHDnu2f",
+          "state": {
+            "status": "error",
+            "input": {
+              "patchText": "*** Begin Patch\n*** Update File: README.md\n@@\n-Project Demo Verification\n-=========================\n-\n-This repository contains an entire demo used for verification.\n-\n-Random Note: The quick brown fox jumped over 13 lazy dogs — this README was\n-created to confirm the workspace and file creation flow.\n-\n-If you can see this file, the demo workspace is being used correctly.\n-\n-(End of file - total 9 lines)\n+Project Demo Verification\n+=========================\n+\n+This repository contains an entire demo used for verification.\n+\n+Random Note: The quick brown fox jumped over 13 lazy dogs — this README was\n+created to confirm the workspace and file creation flow.\n+\n+If you can see this file, the demo workspace is being used correctly.\n+\n+Tracked with entire.\n*** End Patch"
+            },
+            "error": "apply_patch verification failed: Error: Failed to find expected lines in /root/Panathenaia/entiredemo/README.md:\nProject Demo Verification\n=========================\n\nThis repository contains an entire demo used for verification.\n\nRandom Note: The quick brown fox jumped over 13 lazy dogs — this README was\ncreated to confirm the workspace and file creation flow.\n\nIf you can see this file, the demo workspace is being used correctly.\n\n(End of file - total 9 lines)",
+            "time": {
+              "start": 1779951677261,
+              "end": 1779951677271
+            }
+          },
+          "id": "prt_e6d632766001yOigOdqICwVgpE",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d63137f001W8Ze35mgoPDGmG"
+        },
+        {
+          "reason": "tool-calls",
+          "snapshot": "f7432e0f3e74269fba27c44c511d769be0b54ef0",
+          "type": "step-finish",
+          "tokens": {
+            "total": 8433,
+            "input": 186,
+            "output": 567,
+            "reasoning": 0,
+            "cache": {
+              "write": 0,
+              "read": 7680
+            }
+          },
+          "cost": 0,
+          "id": "prt_e6d632f64001DW4HRg0eewxEOY",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d63137f001W8Ze35mgoPDGmG"
+        }
+      ]
+    },
+    {
+      "info": {
+        "parentID": "msg_e6d62e517001dO2W0rk5jpre8j",
+        "role": "assistant",
+        "mode": "build",
+        "agent": "build",
+        "path": {
+          "cwd": "/root/Panathenaia/entiredemo",
+          "root": "/root/Panathenaia/entiredemo"
+        },
+        "cost": 0,
+        "tokens": {
+          "total": 8609,
+          "input": 408,
+          "output": 393,
+          "reasoning": 0,
+          "cache": {
+            "write": 0,
+            "read": 7808
+          }
+        },
+        "modelID": "gpt-5-mini",
+        "providerID": "github-copilot",
+        "time": {
+          "created": 1779951677323,
+          "completed": 1779951689232
+        },
+        "finish": "tool-calls",
+        "id": "msg_e6d632f8b001xHy5bGU430pPuR",
+        "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u"
+      },
+      "parts": [
+        {
+          "snapshot": "f7432e0f3e74269fba27c44c511d769be0b54ef0",
+          "type": "step-start",
+          "id": "prt_e6d633e7d001hFwPR5tk5tXJv6",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d632f8b001xHy5bGU430pPuR"
+        },
+        {
+          "type": "tool",
+          "tool": "apply_patch",
+          "callID": "call_psZ5OsqLqDA0oVGmhajEgoKG",
+          "state": {
+            "status": "completed",
+            "input": {
+              "patchText": "*** Begin Patch\n*** Update File: README.md\n@@\n-Project Demo Verification\n-=========================\n-\n-This repository contains an entire demo used for verification.\n-\n-Random Note: The quick brown fox jumped over 13 lazy dogs — this README was\n-created to confirm the workspace and file creation flow.\n-\n-If you can see this file, the demo workspace is being used correctly.\n-\n+Project Demo Verification\n+=========================\n+\n+This repository contains an entire demo used for verification.\n+\n+Random Note: The quick brown fox jumped over 13 lazy dogs — this README was\n+created to confirm the workspace and file creation flow.\n+\n+If you can see this file, the demo workspace is being used correctly.\n+\n+Tracked with entire.\n*** End Patch"
+            },
+            "output": "Success. Updated the following files:\nM README.md",
+            "metadata": {
+              "diff": "Index: /root/Panathenaia/entiredemo/README.md\n===================================================================\n--- /root/Panathenaia/entiredemo/README.md\n+++ /root/Panathenaia/entiredemo/README.md\n@@ -6,4 +6,6 @@\n Random Note: The quick brown fox jumped over 13 lazy dogs — this README was\n created to confirm the workspace and file creation flow.\n \n If you can see this file, the demo workspace is being used correctly.\n+\n+Tracked with entire.\n\n",
+              "files": [
+                {
+                  "filePath": "/root/Panathenaia/entiredemo/README.md",
+                  "relativePath": "README.md",
+                  "type": "update",
+                  "patch": "Index: /root/Panathenaia/entiredemo/README.md\n===================================================================\n--- /root/Panathenaia/entiredemo/README.md\n+++ /root/Panathenaia/entiredemo/README.md\n@@ -6,4 +6,6 @@\n Random Note: The quick brown fox jumped over 13 lazy dogs — this README was\n created to confirm the workspace and file creation flow.\n \n If you can see this file, the demo workspace is being used correctly.\n+\n+Tracked with entire.\n",
+                  "additions": 2,
+                  "deletions": 0
+                }
+              ],
+              "diagnostics": {},
+              "truncated": false
+            },
+            "title": "Success. Updated the following files:\nM README.md",
+            "time": {
+              "start": 1779951682969,
+              "end": 1779951689121
+            }
+          },
+          "id": "prt_e6d633e820017NDvueuPnEyiFf",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d632f8b001xHy5bGU430pPuR"
+        },
+        {
+          "reason": "tool-calls",
+          "snapshot": "6c6ed1b1b604c0066dee01acabd0b5aabd9ec209",
+          "type": "step-finish",
+          "tokens": {
+            "total": 8609,
+            "input": 408,
+            "output": 393,
+            "reasoning": 0,
+            "cache": {
+              "write": 0,
+              "read": 7808
+            }
+          },
+          "cost": 0,
+          "id": "prt_e6d635ddb001rqsbFBNXo9UYKp",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d632f8b001xHy5bGU430pPuR"
+        },
+        {
+          "type": "patch",
+          "hash": "f7432e0f3e74269fba27c44c511d769be0b54ef0",
+          "files": [
+            "/root/Panathenaia/entiredemo/README.md"
+          ],
+          "id": "prt_e6d635e0c001BEAXj7JmjxdjkA",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d632f8b001xHy5bGU430pPuR"
+        }
+      ]
+    },
+    {
+      "info": {
+        "parentID": "msg_e6d62e517001dO2W0rk5jpre8j",
+        "role": "assistant",
+        "mode": "build",
+        "agent": "build",
+        "path": {
+          "cwd": "/root/Panathenaia/entiredemo",
+          "root": "/root/Panathenaia/entiredemo"
+        },
+        "cost": 0,
+        "tokens": {
+          "total": 8462,
+          "input": 624,
+          "output": 30,
+          "reasoning": 0,
+          "cache": {
+            "write": 0,
+            "read": 7808
+          }
+        },
+        "modelID": "gpt-5-mini",
+        "providerID": "github-copilot",
+        "time": {
+          "created": 1779951689240,
+          "completed": 1779951690817
+        },
+        "finish": "tool-calls",
+        "id": "msg_e6d635e18001T6YkdZWveGL9SJ",
+        "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u"
+      },
+      "parts": [
+        {
+          "snapshot": "6c6ed1b1b604c0066dee01acabd0b5aabd9ec209",
+          "type": "step-start",
+          "id": "prt_e6d6363070016jOclZuQDtE7PF",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d635e18001T6YkdZWveGL9SJ"
+        },
+        {
+          "type": "tool",
+          "tool": "read",
+          "callID": "call_5eI1TvUJNHcoPlfYxw0kguKU",
+          "state": {
+            "status": "completed",
+            "input": {
+              "filePath": "/root/Panathenaia/entiredemo/README.md"
+            },
+            "output": "<path>/root/Panathenaia/entiredemo/README.md</path>\n<type>file</type>\n<content>\n1: Project Demo Verification\n2: =========================\n3: \n4: This repository contains an entire demo used for verification.\n5: \n6: Random Note: The quick brown fox jumped over 13 lazy dogs — this README was\n7: created to confirm the workspace and file creation flow.\n8: \n9: If you can see this file, the demo workspace is being used correctly.\n10: \n11: Tracked with entire.\n\n(End of file - total 11 lines)\n</content>",
+            "metadata": {
+              "preview": "Project Demo Verification\n=========================\n\nThis repository contains an entire demo used for verification.\n\nRandom Note: The quick brown fox jumped over 13 lazy dogs — this README was\ncreated to confirm the workspace and file creation flow.\n\nIf you can see this file, the demo workspace is being used correctly.\n\nTracked with entire.",
+              "truncated": false,
+              "loaded": []
+            },
+            "title": "README.md",
+            "time": {
+              "start": 1779951690728,
+              "end": 1779951690750
+            }
+          },
+          "id": "prt_e6d63630a001O7j7uWSsn9VMIC",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d635e18001T6YkdZWveGL9SJ"
+        },
+        {
+          "reason": "tool-calls",
+          "snapshot": "6c6ed1b1b604c0066dee01acabd0b5aabd9ec209",
+          "type": "step-finish",
+          "tokens": {
+            "total": 8462,
+            "input": 624,
+            "output": 30,
+            "reasoning": 0,
+            "cache": {
+              "write": 0,
+              "read": 7808
+            }
+          },
+          "cost": 0,
+          "id": "prt_e6d636422001SJ5VsMnAkR2Tpv",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d635e18001T6YkdZWveGL9SJ"
+        }
+      ]
+    },
+    {
+      "info": {
+        "parentID": "msg_e6d62e517001dO2W0rk5jpre8j",
+        "role": "assistant",
+        "mode": "build",
+        "agent": "build",
+        "path": {
+          "cwd": "/root/Panathenaia/entiredemo",
+          "root": "/root/Panathenaia/entiredemo"
+        },
+        "cost": 0,
+        "tokens": {
+          "total": 8756,
+          "input": 157,
+          "output": 151,
+          "reasoning": 0,
+          "cache": {
+            "write": 0,
+            "read": 8448
+          }
+        },
+        "modelID": "gpt-5-mini",
+        "providerID": "github-copilot",
+        "time": {
+          "created": 1779951690824,
+          "completed": 1779951694616
+        },
+        "finish": "stop",
+        "id": "msg_e6d636448001PROUAG3y7Fp4Tw",
+        "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u"
+      },
+      "parts": [
+        {
+          "snapshot": "6c6ed1b1b604c0066dee01acabd0b5aabd9ec209",
+          "type": "step-start",
+          "id": "prt_e6d636945001yWhvw4CERh4lQ4",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d636448001PROUAG3y7Fp4Tw"
+        },
+        {
+          "type": "text",
+          "text": "I added a single tracking line to the README.\n\nChange made:\n- Appended \"Tracked with entire.\" to README.md\n\nUpdated file preview:\n1: Project Demo Verification\n2: =========================\n3: \n4: This repository contains an entire demo used for verification.\n5: \n6: Random Note: The quick brown fox jumped over 13 lazy dogs — this README was\n7: created to confirm the workspace and file creation flow.\n8: \n9: If you can see this file, the demo workspace is being used correctly.\n10: \n11: Tracked with entire.\n\nIf you want a different message, a timestamp, or a git commit with a specific message, tell me and I’ll make that change.",
+          "time": {
+            "start": 1779951692104,
+            "end": 1779951694577
+          },
+          "id": "prt_e6d636948001K5GbrsrLPPRZuf",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d636448001PROUAG3y7Fp4Tw"
+        },
+        {
+          "reason": "stop",
+          "snapshot": "6c6ed1b1b604c0066dee01acabd0b5aabd9ec209",
+          "type": "step-finish",
+          "tokens": {
+            "total": 8756,
+            "input": 157,
+            "output": 151,
+            "reasoning": 0,
+            "cache": {
+              "write": 0,
+              "read": 8448
+            }
+          },
+          "cost": 0,
+          "id": "prt_e6d637300001bw0X7XaI2TyiuP",
+          "sessionID": "ses_1929d1afaffeVXtPJ2eQJwhy8u",
+          "messageID": "msg_e6d636448001PROUAG3y7Fp4Tw"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+so make a change to the @README.md so that i can track the change with entire
+Called the Read tool with the following input: {"filePath":"/root/Panathenaia/entiredemo/README.md"}
+<path>/root/Panathenaia/entiredemo/README.md</path>
+<type>file</type>
+<content>
+1: Project Demo Verification
+2: =========================
+3: 
+4: This repository contains an entire demo used for verification.
+5: 
+6: Random Note: The quick brown fox jumped over 13 lazy dogs — this README was
+7: created to confirm the workspace and file creation flow.
+8: 
+9: If you can see this file, the demo workspace is being used correctly.
+
+(End of file - total 9 lines)
+</content>
